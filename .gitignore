@@ -1,0 +1,16 @@
+# Virtual Environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# YOLO files
+runs/
+
+# OS files
+.DS_Store
+Thumbs.db
