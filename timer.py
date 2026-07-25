@@ -2,11 +2,15 @@ import time
 
 
 class StudyTimer:
+
     def __init__(self):
         self.start_time = time.time()
 
+    def get_seconds(self):
+        return int(time.time() - self.start_time)
+
     def get_time(self):
-        elapsed = int(time.time() - self.start_time)
+        elapsed = self.get_seconds()
 
         hours = elapsed // 3600
         minutes = (elapsed % 3600) // 60
